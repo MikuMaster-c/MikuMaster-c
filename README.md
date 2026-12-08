@@ -9,19 +9,3 @@
 </a>
 </p>
 
-## 🥱About me
-
-- Name: Xvwen Huang
-- Nickname：MikuMaster（NyaliCiallo)
-- Hometown: Yichun, Jiangxi Province in China
-- Educational experience
-   - Undergraduate(2024.09-now): Software engineering, University of Electronic Science and Technology of China
-     
-
-## 🛠Tech stack
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,pytorch,python,c,anaconda,ps,ae" />
-  </a>
-</p>
